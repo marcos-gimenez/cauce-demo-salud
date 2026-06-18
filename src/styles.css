@@ -544,6 +544,34 @@ p {
   justify-content: center;
 }
 
+.final-cta {
+  padding: 86px 0;
+  color: #fff;
+  text-align: center;
+  background:
+    radial-gradient(circle at 82% 16%, rgba(141, 230, 230, 0.2), transparent 30%),
+    radial-gradient(circle at 12% 90%, rgba(36, 163, 167, 0.24), transparent 32%),
+    linear-gradient(135deg, #062f3f, var(--primary));
+}
+
+.final-cta-content {
+  max-width: 860px;
+}
+
+.final-cta .eyebrow {
+  color: #8de6e6;
+}
+
+.final-cta h2 {
+  margin-bottom: 20px;
+}
+
+.final-cta p {
+  margin-bottom: 30px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 19px;
+}
+
 .split {
   display: grid;
   grid-template-columns: 1fr 1fr;

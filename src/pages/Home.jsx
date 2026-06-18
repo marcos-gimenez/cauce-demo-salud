@@ -115,21 +115,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <section className="cta-section">
-        <div className="container cta-content">
-          <h2>¿Necesitás atención médica?</h2>
-          <p>Solicitá tu turno o contactanos para orientar tu consulta.</p>
-          <div className="hero-actions">
-            <Button size="lg" variant="white" href={contact.whatsapp} target="_blank" rel="noreferrer">
-              Solicitar turno
-            </Button>
-            <Button size="lg" variant="ghost-light" to="/contacto">
-              Contactar
-            </Button>
-          </div>
-        </div>
-      </section>
     </>
   );
 }

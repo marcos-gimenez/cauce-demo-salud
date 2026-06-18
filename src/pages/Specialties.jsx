@@ -1,7 +1,5 @@
-import { ArrowRight } from 'lucide-react';
-import Button from '../components/Button.jsx';
 import Card from '../components/Card.jsx';
-import { contact, specialties } from '../data/siteData.js';
+import { specialties } from '../data/siteData.js';
 import { PageHero } from './About.jsx';
 
 export default function Specialties() {
@@ -38,17 +36,6 @@ export default function Specialties() {
               </div>
             </Card>
           ))}
-        </div>
-      </section>
-      <section className="section muted">
-        <div className="container cta-inline">
-          <div>
-            <h2>¿Necesitás consultar con un especialista?</h2>
-            <p>Te orientamos para elegir la especialidad adecuada según tu consulta.</p>
-          </div>
-          <Button href={contact.whatsapp} target="_blank" rel="noreferrer">
-            Solicitar turno <ArrowRight size={18} />
-          </Button>
         </div>
       </section>
     </>
